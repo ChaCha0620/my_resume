@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="zh-hant-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jorden's Resume</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Noto+Sans+TC:wght@300;400;700&family=Noto+Serif+TC:wght@700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/reset.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+  </head>
+  <body>
+    <header id="Header">
+      <div class="logo">
+        <a href="#Banner">
+          <div class="logo-img-wrapper">
+            <!-- 預設Logo -->
+            <img
+              class="default-img"
+              src="https://doghealth.east.org.tw/wp-content/uploads/2021/12/%E5%90%89%E5%A8%83%E5%A8%8304.jpg"
+              alt="Logo"
+            />
+            <!-- 變換圖片 -->
+            <img
+              class="hover-img"
+              src="https://images.chinatimes.com/newsphoto/2019-01-31/656/20190131001004.jpg"
+              alt="Meme Logo"
+            />
+          </div>
+          <span class="logo-text">Jorden Studio.</span>
+        </a>
+      </div>
+      <nav class="navbar">
+        <ul>
+          <li><a href="#About">關於我</a></li>
+          <li><a href="#Skills">專業技能</a></li>
+          <li><a href="#Portfolio">作品集</a></li>
+          <li><a href="#Footer">聯絡資訊</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section id="Banner">
+      <div class="slogan">
+        <h5>Jorden</h5>
+        <h2>
+          努力不一定會成功，<br /><span class="strike">但不努力一定很輕鬆</span>
+        </h2>
+      </div>
+      <!-- 漂浮幾何形狀 -->
+      <div class="circle1"></div>
+      <div class="circle2"></div>
+      <div class="shape"></div>
+      <div class="triangle"></div>
+
+      <div
+        class="dot"
+        style="width: 20px; height: 20px; top: 20%; left: 80%"
+      ></div>
+      <div
+        class="dot"
+        style="
+          width: 15px;
+          height: 15px;
+          bottom: 30%;
+          left: 30%;
+          background: rgba(255, 192, 203, 0.4);
+        "
+      ></div>
+      <div
+        class="dot"
+        style="
+          width: 30px;
+          height: 30px;
+          top: 60%;
+          right: 15%;
+          background: rgba(71, 255, 215, 0.3);
+        "
+      ></div>
+    </section>
+
+    <section id="About">
+      <div class="container">
+        <div class="main-pic">
+          <img src="./imgs/dog.jpg" alt="Profile Picture" />
+        </div>
+        <div class="description">
+          <h2>UX 人機介面網頁設計師</h2>
+          <div class="profile">
+            <p>
+              專注於創造直觀且美觀的使用者體驗。擁有資管背景，能夠有效串接設計理念與技術實作。目前正致力於提升前端開發技能。
+            </p>
+          </div>
+
+          <div class="education">
+            <h3>Education</h3>
+            <ul class="education-list">
+              <li>
+                <h4>資訊管理系</h4>
+                <p class="education-meta">雲林科技大學 | 2021 - 2025</p>
+              </li>
+              <li>
+                <h4>資訊管理系碩士班</h4>
+                <p class="education-meta">臺灣科技大學 | 2025 - 休學中</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skills" id="Skills">
+            <h3>Expertise</h3>
+            <ul class="skill-list">
+              <li>
+                <span class="skill-name">HTML</span>
+                <div class="skill-bar">
+                  <div class="skill-level skill-HTML" style="width: 25%"></div>
+                </div>
+              </li>
+              <li>
+                <span class="skill-name">CSS</span>
+                <div class="skill-bar">
+                  <div class="skill-level skill-CSS" style="width: 25%"></div>
+                </div>
+              </li>
+              <li>
+                <span class="skill-name">JavaScript</span>
+                <div class="skill-bar">
+                  <div
+                    class="skill-level skill-JavaScript"
+                    style="width: 25%"
+                  ></div>
+                </div>
+              </li>
+              <li>
+                <span class="skill-name">WasteTime</span>
+                <div class="skill-bar">
+                  <div
+                    class="skill-level skill-WasteTime"
+                    style="width: 100%"
+                  ></div>
+                </div>
+              </li>
+              <li>
+                <span class="skill-name">WasteMoney</span>
+                <div class="skill-bar">
+                  <div
+                    class="skill-level skill-WasteMoney"
+                    style="width: 100%"
+                  ></div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--作品集 -->
+    <section id="Portfolio">
+      <h2>世界地標</h2>
+      <div class="container">
+        <!-- 卡片1:日本-富士山 -->
+        <div class="card">
+          <div class="side">
+            <img
+              src="https://cdn.zekkei-japan.jp/images/areas/db284a40bc008c81929eea5101690368.jpg"
+              alt="富士山"
+            />
+          </div>
+          <div class="side back">
+            <div class="badge">Asia / Japan</div>
+            <h4>富士山</h4>
+            <p>
+              日本最高的山峰，也是神聖的國家象徵與聯合國教科文組織世界遺產。
+            </p>
+            <a href="#" class="btn-view">View More</a>
+          </div>
+        </div>
+        <!-- 卡片2:法國-艾菲爾鐵塔 -->
+        <div class="card">
+          <div class="side">
+            <img
+              src="https://image.cdn-eztravel.com.tw/dDej7kIJwJPCYpz-ie3Qypzb0VqkVQqZMC6QVRVDluA/g:ce/aHR0cHM6Ly92YWNhdGlvbi5jZG4tZXp0cmF2ZWwuY29tLnR3L2ltZy9WRFIvRlJfMTAzNjg3MDk3Mi5qcGc.jpg"
+              alt="艾菲爾鐵塔"
+            />
+          </div>
+          <div class="side back">
+            <div class="badge">Europe / France</div>
+            <h4>艾菲爾鐵塔</h4>
+            <p>巴黎的標誌性建築，是世界上辨識度最高的鐵製鏤空結構塔。</p>
+            <a href="#" class="btn-view">View More</a>
+          </div>
+        </div>
+        <!-- 卡片3:美國-自由女神像 -->
+        <div class="card">
+          <div class="side">
+            <img
+              src="https://image.cdn-eztravel.com.tw/4jvSG86D0lLXAaXKTCjOs_vP4_ewbWEXqDSVfh6xLsk/g:ce/aHR0cHM6Ly92YWNhdGlvbi5jZG4tZXp0cmF2ZWwuY29tLnR3L2ltZy9WRFIvVVNfNjIzMjU2NzkuanBn.jpg"
+              alt="自由女神像"
+            />
+          </div>
+          <div class="side back">
+            <div class="badge">Americas / USA</div>
+            <h4>自由女神像</h4>
+            <p>
+              位於紐約港的巨型新古典主義雕像，象徵自由與美國對新移民的歡迎。
+            </p>
+            <a href="#" class="btn-view">View More</a>
+          </div>
+        </div>
+        <!-- 卡片4:義大利-比薩斜塔 -->
+        <div class="card">
+          <div class="side">
+            <img
+              src="https://images1.epochhk.com/pictures/234400/8@1200x1200.jpg"
+              alt="比薩斜塔"
+            />
+          </div>
+          <div class="side back">
+            <div class="badge">Europe / Italy</div>
+            <h4>比薩斜塔</h4>
+            <p>比薩大教堂的獨立鐘樓，因地基不均勻而傾斜，舉世聞名。</p>
+            <a href="#" class="btn-view">View More</a>
+          </div>
+        </div>
+        <!-- 卡片5:埃及-金字塔 -->
+        <div class="card">
+          <div class="side">
+            <img
+              src="https://sundaytour.com.tw/upfiles/chinese/attractions/tw_attractions_caty01669259424.jpg"
+              alt="吉薩大金字塔"
+            />
+          </div>
+          <div class="side back">
+            <div class="badge">Africa / Egypt</div>
+            <h4>金字塔</h4>
+            <p>古代世界七大奇蹟之一，見證了古埃及文明的卓越技術與神祕宗教。</p>
+            <a href="#" class="btn-view">View More</a>
+          </div>
+        </div>
+        <!-- 卡片6:英國-大笨鐘 -->
+        <div class="card">
+          <div class="side">
+            <img
+              src="https://www.sundaytour.com.tw/upfiles/chinese/attractions/tw_attractions_caty1543208400.jpg"
+              alt="大笨鐘"
+            />
+          </div>
+          <div class="side back">
+            <div class="badge">Europe / UK</div>
+            <h4>大笨鐘</h4>
+            <p>倫敦西敏寺北端鐘樓的暱稱，展現維多利亞時代的工藝巔峰。</p>
+            <a href="#" class="btn-view">View More</a>
+          </div>
+        </div>
+        <!-- 卡片7:澳洲-雪梨歌劇院 -->
+        <div class="card">
+          <div class="side">
+            <img
+              src="https://www.motive.com.tw/wp-content/uploads/2016/08/Sydney_Opera_House-1.png"
+              alt="雪梨歌劇院"
+            />
+          </div>
+          <div class="side back">
+            <div class="badge">Oceania / Australia</div>
+            <h4>雪梨歌劇院</h4>
+            <p>帆船造型的獨特設計，是20世紀最具代表性的表演藝術中心。</p>
+            <a href="#" class="btn-view">View More</a>
+          </div>
+        </div>
+        <!-- 卡片8:印度-泰姬瑪哈陵 -->
+        <div class="card">
+          <div class="side">
+            <img
+              src="https://www.artisan.com.tw/Zupload/001009/006017/00064767.jpg"
+              alt="泰姬瑪哈陵"
+            />
+          </div>
+          <div class="side back">
+            <div class="badge">Asia / India</div>
+            <h4>泰姬瑪哈陵</h4>
+            <p>白色大理石打造的絕美陵墓，象徵至死不渝的純潔愛情。</p>
+            <a href="#" class="btn-view">View More</a>
+          </div>
+        </div>
+        <!-- 卡片9:中國-長城 -->
+        <div class="card">
+          <div class="side">
+            <img
+              src="https://i.epochtimes.com/assets/uploads/2020/06/shutterstock_275490581.jpg"
+              alt="萬里長城"
+            />
+          </div>
+          <div class="side back">
+            <div class="badge">Asia / China</div>
+            <h4>萬里長城</h4>
+            <p>人類歷史上規模最宏大的軍事防禦工程，綿延數千公里跨越山脈。</p>
+            <a href="#" class="btn-view">View More</a>
+          </div>
+        </div>
+        <!-- 卡片10:巴西-救世基督像 -->
+        <div class="card">
+          <div class="side">
+            <img
+              src="https://img.ltn.com.tw/Upload/news/600/2021/08/25/phpEkqaqU.jpg"
+              alt="救世基督像"
+            />
+          </div>
+          <div class="side back">
+            <div class="badge">Americas / Brazil</div>
+            <h4>救世基督像</h4>
+            <p>俯瞰里約熱內盧的巨大裝飾藝術雕像，象徵和平與博愛。</p>
+            <a href="#" class="btn-view">View More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="Footer">
+      <div class="footer-container">
+        <div class="footer-info">
+          <h2>JORDEN STUDIO.</h2>
+          <p>
+            致力於結合美學與科技，為世界各地的使用者提供最直觀的數位體驗。我們相信設計不僅是視覺，更是一種解決問題的方法。
+          </p>
+        </div>
+        <div class="footer-links">
+          <h3>Sitemap</h3>
+          <ul>
+            <li><a href="#About">關於我</a></li>
+            <li><a href="#Portfolio">作品集</a></li>
+            <li><a href="#">服務項目</a></li>
+            <li><a href="#">回頂部</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h3>Social</h3>
+          <div class="social-icons">
+            <a href="#" class="social-icon" title="Facebook">fb</a>
+            <a href="#" class="social-icon" title="Instagram">ig</a>
+            <a href="#" class="social-icon" title="LinkedIn">in</a>
+            <a href="#" class="social-icon" title="Twitter">tw</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Jorden's Portfolio. All Rights Reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
